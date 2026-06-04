@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Finder — Broken page viewer</title>
+    <link rel="stylesheet" href="viewer.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <span id="badge" class="badge">—</span>
+      <div class="meta">
+        <div id="url" class="url">Loading…</div>
+        <div id="sub" class="sub"></div>
+      </div>
+      <div class="tabs">
+        <button id="tabRendered" class="tab active">Rendered</button>
+        <button id="tabSource" class="tab">Source</button>
+      </div>
+      <div class="actions">
+        <button id="copy" class="act">Copy URL</button>
+        <button id="open" class="act">Open live ↗</button>
+      </div>
+    </header>
+
+    <main>
+      <iframe id="frame" sandbox="allow-same-origin" title="Captured broken page"></iframe>
+      <pre id="source" class="source" hidden></pre>
+      <div id="missing" class="missing" hidden>
+        No captured response body was stored for this URL. Try
+        <b>Open live ↗</b> to load it directly.
+      </div>
+    </main>
+
+    <footer class="credit">created with <span class="heart">♥</span> by charnyl adaro</footer>
+
+    <script src="viewer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #0e1116;
+  color: #e6e9ef;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #171b22;
+  border-bottom: 1px solid #2a313c;
+  flex: none;
+}
+
+.badge {
+  font-weight: 800;
+  font-size: 13px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: rgba(255, 93, 93, 0.15);
+  color: #ff5d5d;
+  flex: none;
+}
+
+.badge.b4xx {
+  background: rgba(255, 179, 64, 0.15);
+  color: #ffb340;
+}
+.badge.b5xx {
+  background: rgba(255, 93, 93, 0.2);
+  color: #ff5d5d;
+}
+
+.meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.url {
+  font-size: 13px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sub {
+  font-size: 11px;
+  color: #8b95a5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tabs {
+  display: flex;
+  background: #0e1116;
+  border: 1px solid #2a313c;
+  border-radius: 8px;
+  overflow: hidden;
+  flex: none;
+}
+
+.tab {
+  border: none;
+  background: transparent;
+  color: #8b95a5;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #4c8dff;
+  color: #fff;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+
+.act {
+  border: 1px solid #2a313c;
+  background: #1e242d;
+  color: #e6e9ef;
+  border-radius: 8px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.act:hover {
+  filter: brightness(1.2);
+}
+
+main {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+}
+
+#frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #fff;
+}
+
+.source {
+  margin: 0;
+  height: 100%;
+  overflow: auto;
+  padding: 14px;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+  color: #c9d3e0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.missing {
+  padding: 30px;
+  color: #8b95a5;
+  font-size: 14px;
+}
+
+.credit {
+  flex: none;
+  text-align: center;
+  font-size: 11px;
+  color: #8b95a5;
+  padding: 7px;
+  background: #171b22;
+  border-top: 1px solid #2a313c;
+  letter-spacing: 0.3px;
+}
+
+.credit .heart {
+  color: #ff5d5d;
+  display: inline-block;
+  animation: heartbeat 1.4s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+}

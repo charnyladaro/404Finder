@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Finder</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="logo">404</span>
+        <div>
+          <h1>404 Finder</h1>
+          <p class="target" id="target">—</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="row">
+        <label class="field">
+          <span>Max pages</span>
+          <input id="maxPages" type="number" min="1" max="20000" value="300" />
+        </label>
+        <label class="field">
+          <span>Concurrency</span>
+          <input id="concurrency" type="number" min="1" max="16" value="6" />
+        </label>
+      </div>
+      <div class="checks">
+        <label><input id="allErrors" type="checkbox" /> All errors (4xx + 5xx), not just 404</label>
+        <label><input id="checkAssets" type="checkbox" checked /> Check assets (images, css, js)</label>
+        <label><input id="includeSubdomains" type="checkbox" /> Include subdomains</label>
+      </div>
+      <div class="buttons">
+        <button id="start" class="primary">Start scan</button>
+        <button id="stop" class="ghost" disabled>Stop</button>
+        <button id="clear" class="ghost">Clear</button>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><b id="statScanned">0</b><span>scanned</span></div>
+      <div class="stat"><b id="statQueued">0</b><span>in queue</span></div>
+      <div class="stat broken"><b id="statBroken">0</b><span>broken</span></div>
+      <div class="status-dot" id="statusDot" title="idle"></div>
+    </section>
+
+    <section class="results">
+      <div class="results-head">
+        <input id="filter" type="search" placeholder="Filter by URL / status…" />
+        <span id="count" class="count">0 results</span>
+      </div>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty">No broken pages yet. Run a scan on the current site.</p>
+    </section>
+
+    <footer id="log" class="log"></footer>
+
+    <div class="credit">created with <span class="heart">♥</span> by charnyl adaro</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

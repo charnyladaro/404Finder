@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "404 Finder — Deep Broken Page Crawler",
+  "version": "1.0.0",
+  "description": "Crawls deep inside a web app, finds every 404 / broken page, and lets you view the broken screen right inside the extension.",
+  "author": "charnyl adaro",
+  "permissions": ["activeTab", "tabs", "storage", "alarms"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "404 Finder"
+  }
+}
